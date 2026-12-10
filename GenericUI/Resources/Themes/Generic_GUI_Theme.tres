@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=8 format=3 uid="uid://cmmx2yk0364n8"]
+[gd_resource type="Theme" format=3 uid="uid://cmmx2yk0364n8"]
 
 [ext_resource type="FontFile" uid="uid://dodnbc7trbtaw" path="res://GenericUI/Resources/Fonts/Kenney Mini Square Mono.ttf" id="1_vqchn"]
 [ext_resource type="Texture2D" uid="uid://bw7hn5g386anw" path="res://GenericUI/Resources/Textures/tilemap.png" id="2_txex6"]
