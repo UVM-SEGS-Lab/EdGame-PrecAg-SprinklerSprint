@@ -27,7 +27,7 @@ func _ready() -> void:
 	pass
 
 
-func update_season_ui(prev_threshold : int, curr_threshold : int):
+func update_season_ui(_prev_threshold : int, _curr_threshold : int):
 
 	label.text = (new_season_reached_text).c_unescape()
 

@@ -63,15 +63,13 @@ func calculate_scale(val : float) -> Vector2:
 	return Vector2(scale_amount, scale_amount)
 
 
-func _on_row_revive(row : FieldRow):
+func _on_row_revive(_row : FieldRow):
 
 	visible = true
 
 
-func _on_row_death(row : FieldRow):
+func _on_row_death(_row : FieldRow):
 
 	visible = false
 
 	pass
-
-

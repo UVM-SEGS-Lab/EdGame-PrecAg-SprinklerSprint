@@ -70,7 +70,7 @@ func _ready() -> void:
 	pass
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	pass
 
 
@@ -81,7 +81,7 @@ func advance_season():
 	pass
 
 
-func check_for_new_season(prev_points : int, curr_points : int):
+func check_for_new_season(_prev_points : int, curr_points : int):
 
 	if curr_points >= season_points_requirement:
 
@@ -231,7 +231,7 @@ func _on_row_died(field_row : FieldRow):
 	pass
 
 
-func _on_row_revived(field_row : FieldRow):
+func _on_row_revived(_field_row : FieldRow):
 	pass
 
 

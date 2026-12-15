@@ -24,7 +24,7 @@ func _ready() -> void:
 
 
 
-func update_label(prev_points : int, curr_points : int) -> void:
+func update_label(_prev_points : int, curr_points : int) -> void:
 
 	var label_text : String = preceding_line
 

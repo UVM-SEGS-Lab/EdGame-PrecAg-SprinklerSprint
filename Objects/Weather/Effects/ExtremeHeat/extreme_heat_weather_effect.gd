@@ -28,7 +28,7 @@ func _ready() -> void:
 	update_overlay_alpha(0)
 
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	pass
 
 func specific_start_weather_effect() -> void:
@@ -85,6 +85,3 @@ func update_overlay_alpha(alpha : float):
 #
 	#var screen_fade_tween := get_tree().create_tween()
 	#screen_fade_tween.tween_property(sunshine_overlay, "modulate", Color(1, 1, 1, 0), sunshine_fade_time)
-
-
-
