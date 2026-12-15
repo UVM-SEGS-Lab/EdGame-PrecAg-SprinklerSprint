@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=3 uid="uid://yamxwm88fwrg"]
+[gd_scene format=3 uid="uid://yamxwm88fwrg"]
 
 [ext_resource type="Script" uid="uid://0hedb0cpd3k" path="res://Objects/zMisc/scene_transition.gd" id="1_2p44a"]
 [ext_resource type="Theme" uid="uid://cmmx2yk0364n8" path="res://GenericUI/Resources/Themes/Generic_GUI_Theme.tres" id="2_xqnfq"]
@@ -64,10 +64,10 @@ region = Rect2(0, 0, 275, 254)
 atlas = ExtResource("10_ob1ut")
 region = Rect2(64, 32, 32, 16)
 
-[node name="TutorialScreen1" type="CanvasLayer"]
+[node name="TutorialScreen1" type="CanvasLayer" unique_id=132701795]
 script = ExtResource("1_2p44a")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=1283055309]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -75,13 +75,13 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_xqnfq")
 
-[node name="Buttons" type="HBoxContainer" parent="Panel"]
+[node name="Buttons" type="HBoxContainer" parent="Panel" unique_id=1086421996]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 40.0
-offset_top = 556.0
+offset_top = 620.0
 offset_right = -40.0
 offset_bottom = -52.0
 grow_horizontal = 2
@@ -89,7 +89,7 @@ grow_vertical = 2
 theme_override_constants/separation = 185
 alignment = 1
 
-[node name="MainMenu" type="Button" parent="Panel/Buttons"]
+[node name="MainMenu" type="Button" parent="Panel/Buttons" unique_id=1376896867]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -97,7 +97,7 @@ theme = ExtResource("2_xqnfq")
 theme_override_font_sizes/font_size = 32
 text = "MAIN MENU"
 
-[node name="Play" type="Button" parent="Panel/Buttons"]
+[node name="Play" type="Button" parent="Panel/Buttons" unique_id=738373604]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -105,7 +105,7 @@ theme = ExtResource("2_xqnfq")
 theme_override_font_sizes/font_size = 32
 text = "NEXT"
 
-[node name="PlayerAnims" type="HBoxContainer" parent="Panel"]
+[node name="PlayerAnims" type="HBoxContainer" parent="Panel" unique_id=1387149432]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -116,7 +116,7 @@ offset_right = -834.0
 offset_bottom = -592.0
 alignment = 1
 
-[node name="PlayerLeft" type="TextureRect" parent="Panel/PlayerAnims"]
+[node name="PlayerLeft" type="TextureRect" parent="Panel/PlayerAnims" unique_id=202349144]
 layout_mode = 2
 texture = SubResource("AtlasTexture_wu7qo")
 expand_mode = 3
@@ -126,7 +126,7 @@ fps = 8.0
 start_x = 0
 end_x = 5
 
-[node name="PlayerIdle" type="TextureRect" parent="Panel/PlayerAnims"]
+[node name="PlayerIdle" type="TextureRect" parent="Panel/PlayerAnims" unique_id=33692722]
 layout_mode = 2
 texture = SubResource("AtlasTexture_xqsmq")
 expand_mode = 3
@@ -136,7 +136,7 @@ fps = 8.0
 start_x = 0
 end_x = 5
 
-[node name="PlayerRight" type="TextureRect" parent="Panel/PlayerAnims"]
+[node name="PlayerRight" type="TextureRect" parent="Panel/PlayerAnims" unique_id=16531268]
 layout_mode = 2
 texture = SubResource("AtlasTexture_7f62a")
 expand_mode = 3
@@ -146,7 +146,7 @@ fps = 8.0
 start_x = 0
 end_x = 5
 
-[node name="ArrowKeys" type="HBoxContainer" parent="Panel"]
+[node name="ArrowKeys" type="HBoxContainer" parent="Panel" unique_id=113080687]
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
@@ -158,7 +158,7 @@ offset_bottom = -488.0
 theme_override_constants/separation = 40
 alignment = 1
 
-[node name="ArrowLeft" type="TextureRect" parent="Panel/ArrowKeys"]
+[node name="ArrowLeft" type="TextureRect" parent="Panel/ArrowKeys" unique_id=1683233108]
 layout_mode = 2
 texture = SubResource("AtlasTexture_anj3p")
 expand_mode = 3
@@ -167,13 +167,13 @@ script = ExtResource("11_r823y")
 other_tex_region = Rect2(32, 112, 16, 16)
 flip_time = 0.33
 
-[node name="Buffer" type="TextureRect" parent="Panel/ArrowKeys"]
+[node name="Buffer" type="TextureRect" parent="Panel/ArrowKeys" unique_id=2038179000]
 layout_mode = 2
 texture = SubResource("AtlasTexture_hjvrm")
 expand_mode = 3
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="Panel/ArrowKeys/Buffer"]
+[node name="Label" type="Label" parent="Panel/ArrowKeys/Buffer" unique_id=248134822]
 self_modulate = Color(0, 0, 0, 1)
 layout_mode = 1
 anchors_preset = 15
@@ -191,7 +191,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="ArrowRight" type="TextureRect" parent="Panel/ArrowKeys"]
+[node name="ArrowRight" type="TextureRect" parent="Panel/ArrowKeys" unique_id=1729612634]
 layout_mode = 2
 texture = SubResource("AtlasTexture_1hn3a")
 expand_mode = 3
@@ -200,7 +200,7 @@ script = ExtResource("11_r823y")
 other_tex_region = Rect2(48, 0, 16, 16)
 flip_time = 0.33
 
-[node name="GoalDescription" type="Label" parent="Panel"]
+[node name="GoalDescription" type="Label" parent="Panel" unique_id=569984180]
 self_modulate = Color(0, 0, 0, 1)
 layout_mode = 1
 anchors_preset = 13
@@ -224,7 +224,7 @@ vertical_alignment = 1
 autowrap_mode = 2
 uppercase = true
 
-[node name="OffSprinkler" type="Control" parent="Panel"]
+[node name="OffSprinkler" type="Control" parent="Panel" unique_id=1313303404]
 anchors_preset = 0
 offset_left = 1048.0
 offset_top = 32.0
@@ -232,13 +232,13 @@ offset_right = 1088.0
 offset_bottom = 72.0
 scale = Vector2(0.64, 0.64)
 
-[node name="Sprinkler" type="TextureRect" parent="Panel/OffSprinkler"]
+[node name="Sprinkler" type="TextureRect" parent="Panel/OffSprinkler" unique_id=1233345983]
 layout_mode = 0
 offset_right = 72.0
 offset_bottom = 72.0
 texture = ExtResource("6_ywu3t")
 
-[node name="Field" type="TextureRect" parent="Panel/OffSprinkler/Sprinkler"]
+[node name="Field" type="TextureRect" parent="Panel/OffSprinkler/Sprinkler" unique_id=946483394]
 layout_mode = 0
 offset_left = -48.0
 offset_top = 96.0
@@ -246,7 +246,7 @@ offset_right = 114.0
 offset_bottom = 580.0
 texture = ExtResource("7_hur5h")
 
-[node name="OnSprinkler" type="Control" parent="Panel"]
+[node name="OnSprinkler" type="Control" parent="Panel" unique_id=1358804500]
 anchors_preset = 0
 offset_left = 1216.0
 offset_top = 32.0
@@ -254,13 +254,13 @@ offset_right = 1256.0
 offset_bottom = 72.0
 scale = Vector2(0.64, 0.64)
 
-[node name="Sprinkler" type="TextureRect" parent="Panel/OnSprinkler"]
+[node name="Sprinkler" type="TextureRect" parent="Panel/OnSprinkler" unique_id=1352649580]
 layout_mode = 0
 offset_right = 72.0
 offset_bottom = 72.0
 texture = ExtResource("6_ywu3t")
 
-[node name="Field" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler"]
+[node name="Field" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler" unique_id=1408954128]
 layout_mode = 0
 offset_left = -48.0
 offset_top = 96.0
@@ -268,7 +268,7 @@ offset_right = 114.0
 offset_bottom = 580.0
 texture = ExtResource("7_hur5h")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field"]
+[node name="TextureRect" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field" unique_id=691917894]
 layout_mode = 0
 offset_left = -19.1875
 offset_top = 25.875
@@ -281,7 +281,7 @@ sprite_dimensions = Vector2i(275, 254)
 num_columns = 15
 num_sprites = 156
 
-[node name="TextureRect2" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field"]
+[node name="TextureRect2" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field" unique_id=416278907]
 layout_mode = 0
 offset_left = -19.1875
 offset_top = 121.188
@@ -294,7 +294,7 @@ sprite_dimensions = Vector2i(275, 254)
 num_columns = 15
 num_sprites = 156
 
-[node name="TextureRect3" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field"]
+[node name="TextureRect3" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field" unique_id=1858034992]
 layout_mode = 0
 offset_left = -19.1875
 offset_top = 214.938
@@ -307,7 +307,7 @@ sprite_dimensions = Vector2i(275, 254)
 num_columns = 15
 num_sprites = 156
 
-[node name="TextureRect4" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field"]
+[node name="TextureRect4" type="TextureRect" parent="Panel/OnSprinkler/Sprinkler/Field" unique_id=1116774615]
 layout_mode = 0
 offset_left = -19.1875
 offset_top = 308.688
@@ -320,7 +320,7 @@ sprite_dimensions = Vector2i(275, 254)
 num_columns = 15
 num_sprites = 156
 
-[node name="SprinklerControlsLabel" type="Label" parent="Panel"]
+[node name="SprinklerControlsLabel" type="Label" parent="Panel" unique_id=1579792035]
 self_modulate = Color(0, 0, 0, 1)
 layout_mode = 1
 anchors_preset = -1
@@ -336,7 +336,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="TextureRect" type="TextureRect" parent="Panel/SprinklerControlsLabel"]
+[node name="TextureRect" type="TextureRect" parent="Panel/SprinklerControlsLabel" unique_id=439811991]
 layout_mode = 0
 offset_left = -8.0
 offset_top = 96.0
@@ -348,7 +348,7 @@ stretch_mode = 5
 script = ExtResource("11_r823y")
 other_tex_region = Rect2(64, 96, 32, 16)
 
-[node name="MusicPlayerNotifier" parent="." instance=ExtResource("6_xdwvs")]
+[node name="MusicPlayerNotifier" parent="." unique_id=779669386 instance=ExtResource("6_xdwvs")]
 audio = ExtResource("7_gyu2t")
 
 [connection signal="pressed" from="Panel/Buttons/MainMenu" to="." method="transition_scene" binds= ["res://Objects/GameScenes/main_menu.tscn"]]

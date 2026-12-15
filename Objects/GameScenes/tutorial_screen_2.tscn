@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://dlfsuualafnh"]
+[gd_scene format=3 uid="uid://dlfsuualafnh"]
 
 [ext_resource type="Script" uid="uid://0hedb0cpd3k" path="res://Objects/zMisc/scene_transition.gd" id="1_4x51b"]
 [ext_resource type="Theme" uid="uid://cmmx2yk0364n8" path="res://GenericUI/Resources/Themes/Generic_GUI_Theme.tres" id="2_hfv7r"]
@@ -31,10 +31,10 @@ region = Rect2(0, 0, 267, 300)
 atlas = ExtResource("9_cmeev")
 region = Rect2(0, 0, 211, 300)
 
-[node name="TutorialScreen1" type="CanvasLayer"]
+[node name="TutorialScreen1" type="CanvasLayer" unique_id=1282081259]
 script = ExtResource("1_4x51b")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=816648219]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -42,13 +42,13 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_hfv7r")
 
-[node name="Buttons" type="HBoxContainer" parent="Panel"]
+[node name="Buttons" type="HBoxContainer" parent="Panel" unique_id=172260617]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 40.0
-offset_top = 556.0
+offset_top = 620.0
 offset_right = -40.0
 offset_bottom = -52.0
 grow_horizontal = 2
@@ -56,7 +56,7 @@ grow_vertical = 2
 theme_override_constants/separation = 185
 alignment = 1
 
-[node name="Previous" type="Button" parent="Panel/Buttons"]
+[node name="Previous" type="Button" parent="Panel/Buttons" unique_id=433439817]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -64,7 +64,7 @@ theme = ExtResource("2_hfv7r")
 theme_override_font_sizes/font_size = 32
 text = "PREVIOUS"
 
-[node name="Next" type="Button" parent="Panel/Buttons"]
+[node name="Next" type="Button" parent="Panel/Buttons" unique_id=1526452896]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -72,7 +72,7 @@ theme = ExtResource("2_hfv7r")
 theme_override_font_sizes/font_size = 32
 text = "NEXT"
 
-[node name="Explanations" type="HBoxContainer" parent="Panel"]
+[node name="Explanations" type="HBoxContainer" parent="Panel" unique_id=1618146110]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -83,7 +83,7 @@ grow_vertical = 2
 theme_override_constants/separation = 90
 alignment = 1
 
-[node name="SprinklerExplanation" type="Label" parent="Panel/Explanations"]
+[node name="SprinklerExplanation" type="Label" parent="Panel/Explanations" unique_id=927896509]
 modulate = Color(0, 0, 0, 1)
 custom_minimum_size = Vector2(262.625, 0)
 layout_mode = 2
@@ -95,7 +95,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="SprinklerExplanation2" type="Label" parent="Panel/Explanations"]
+[node name="SprinklerExplanation2" type="Label" parent="Panel/Explanations" unique_id=1599350992]
 modulate = Color(0, 0, 0, 1)
 custom_minimum_size = Vector2(262.625, 0)
 layout_mode = 2
@@ -107,7 +107,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="CircleExplanation" type="Label" parent="Panel/Explanations"]
+[node name="CircleExplanation" type="Label" parent="Panel/Explanations" unique_id=1455446443]
 modulate = Color(0, 0, 0, 1)
 custom_minimum_size = Vector2(262.625, 0)
 layout_mode = 2
@@ -119,7 +119,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="CircleExplanation2" type="Label" parent="Panel/Explanations"]
+[node name="CircleExplanation2" type="Label" parent="Panel/Explanations" unique_id=1229526157]
 modulate = Color(0, 0, 0, 1)
 custom_minimum_size = Vector2(262.625, 0)
 layout_mode = 2
@@ -131,7 +131,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 
-[node name="Healthy" type="TextureRect" parent="Panel"]
+[node name="Healthy" type="TextureRect" parent="Panel" unique_id=1176420443]
 layout_mode = 0
 offset_left = 72.0
 offset_top = 264.0
@@ -142,13 +142,13 @@ texture = SubResource("AtlasTexture_2wbsd")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="Warning" type="Control" parent="Panel"]
+[node name="Warning" type="Control" parent="Panel" unique_id=1901046337]
 anchors_preset = 0
 offset_left = 56.0
 offset_right = 96.0
 offset_bottom = 40.0
 
-[node name="TextureRect2" type="TextureRect" parent="Panel/Warning"]
+[node name="TextureRect2" type="TextureRect" parent="Panel/Warning" unique_id=1493576749]
 layout_mode = 0
 offset_left = 350.0
 offset_top = 264.0
@@ -159,7 +159,7 @@ texture = SubResource("AtlasTexture_j25rf")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="TextureRect3" type="TextureRect" parent="Panel/Warning"]
+[node name="TextureRect3" type="TextureRect" parent="Panel/Warning" unique_id=2015927512]
 layout_mode = 0
 offset_left = 552.0
 offset_top = 264.0
@@ -170,13 +170,13 @@ texture = SubResource("AtlasTexture_y3kiq")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="Danger" type="Control" parent="Panel"]
+[node name="Danger" type="Control" parent="Panel" unique_id=1933255085]
 anchors_preset = 0
 offset_left = 72.0
 offset_right = 112.0
 offset_bottom = 40.0
 
-[node name="TextureRect4" type="TextureRect" parent="Panel/Danger"]
+[node name="TextureRect4" type="TextureRect" parent="Panel/Danger" unique_id=703917362]
 layout_mode = 0
 offset_left = 846.0
 offset_top = 264.0
@@ -187,7 +187,7 @@ texture = SubResource("AtlasTexture_7k7aw")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="TextureRect6" type="TextureRect" parent="Panel/Danger"]
+[node name="TextureRect6" type="TextureRect" parent="Panel/Danger" unique_id=665968023]
 layout_mode = 0
 offset_left = 1088.0
 offset_top = 264.0
@@ -198,7 +198,7 @@ texture = SubResource("AtlasTexture_loabv")
 expand_mode = 3
 stretch_mode = 5
 
-[node name="MusicPlayerNotifier" parent="." instance=ExtResource("12_usgw0")]
+[node name="MusicPlayerNotifier" parent="." unique_id=1149594497 instance=ExtResource("12_usgw0")]
 audio = ExtResource("13_4o1e8")
 
 [connection signal="pressed" from="Panel/Buttons/Previous" to="." method="transition_scene" binds= ["res://Objects/GameScenes/tutorial_screen_1.tscn"]]
