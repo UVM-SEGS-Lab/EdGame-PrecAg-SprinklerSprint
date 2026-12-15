@@ -1,16 +1,18 @@
-[gd_scene load_steps=4 format=3 uid="uid://c3g82syrkn4dl"]
+[gd_scene format=3 uid="uid://c3g82syrkn4dl"]
 
 [ext_resource type="Script" uid="uid://bfr3urkv28b62" path="res://GenericUI/CreditsMenu/credits_menu_generic.gd" id="1_3cutv"]
 [ext_resource type="Theme" uid="uid://cmmx2yk0364n8" path="res://GenericUI/Resources/Themes/Generic_GUI_Theme.tres" id="2_hpwid"]
+[ext_resource type="PackedScene" uid="uid://bexodfelsc044" path="res://Objects/GameScenes/main_menu.tscn" id="2_qy0pl"]
 [ext_resource type="Theme" uid="uid://b7s80u668od01" path="res://GenericUI/Resources/Themes/Generic_Banner.tres" id="3_3cutv"]
 
-[node name="CreditsMenu" type="CanvasLayer" node_paths=PackedStringArray("NextButton", "BackButton", "MainMenuButton")]
+[node name="CreditsMenu" type="CanvasLayer" unique_id=547399152 node_paths=PackedStringArray("NextButton", "BackButton", "MainMenuButton")]
 script = ExtResource("1_3cutv")
 NextButton = NodePath("Panel/Next")
 BackButton = NodePath("Panel/Back")
 MainMenuButton = NodePath("Panel/MainMenu")
+MenuScene = ExtResource("2_qy0pl")
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=2066861514]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -18,7 +20,8 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_hpwid")
 
-[node name="Next" type="Button" parent="Panel"]
+[node name="Next" type="Button" parent="Panel" unique_id=109480298]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -33,7 +36,8 @@ grow_horizontal = 2
 grow_vertical = 2
 text = "Next"
 
-[node name="Back" type="Button" parent="Panel"]
+[node name="Back" type="Button" parent="Panel" unique_id=870899612]
+visible = false
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -49,7 +53,7 @@ grow_vertical = 2
 disabled = true
 text = "Back"
 
-[node name="Panel1" type="Control" parent="Panel"]
+[node name="Panel1" type="Control" parent="Panel" unique_id=2058718208]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -63,7 +67,7 @@ offset_bottom = 20.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label" type="Label" parent="Panel/Panel1"]
+[node name="Label" type="Label" parent="Panel/Panel1" unique_id=1419026712]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -71,17 +75,31 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -602.0
-offset_top = 41.0
+offset_top = -199.155
 offset_right = 604.0
-offset_bottom = 150.0
+offset_bottom = 259.845
 grow_horizontal = 2
 grow_vertical = 2
-text = "
+theme_override_font_sizes/font_size = 21
+text = "Art:
+Dream Mix -- https://dreammix.itch.io/keyboard-keys-for-ui
+josehzz -- https://opengameart.org/content/farming-crops-16x16
+lunar-glitch -- https://lunar-glitch.itch.io/farming-rpg-gui
+cat2x -- https://cat2x.itch.io/retro-rpg-music-pack
+Kenmi -- https://kenmi-art.itch.io/cute-fantasy-rpg
+Helton Yan -- https://heltonyan.itch.io/weatherelements
+SomeoneCool15 (Pixabay) -- https://pixabay.com/sound-effects/crackling-fire-35695/
+rdneubauer (Pixabay) -- https://pixabay.com/sound-effects/metal-squeak-2-91858/
+
+Design:
+Joseph Lyons -- Programming and Design
+Ethan Brett & Ian Melvin -- Additional Programming and Design
+Scott Merill -- Advising and Additional Design
 "
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="MainMenu" type="Button" parent="Panel"]
+[node name="MainMenu" type="Button" parent="Panel" unique_id=1181831860]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -97,7 +115,7 @@ grow_vertical = 0
 theme_override_font_sizes/font_size = 18
 text = "Main Menu"
 
-[node name="Label" type="Label" parent="Panel"]
+[node name="Label" type="Label" parent="Panel" unique_id=1877154860]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
