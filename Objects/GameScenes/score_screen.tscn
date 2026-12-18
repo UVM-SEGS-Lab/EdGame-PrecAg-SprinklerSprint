@@ -27,11 +27,18 @@ star5 = NodePath("../ScorePanel/Label/TextureRect5")
 banner = NodePath("../ScorePanel/Label")
 
 [node name="MainMenu" type="Button" parent="Panel" unique_id=1675150349]
-layout_mode = 0
-offset_left = 517.0
-offset_top = 550.0
-offset_right = 849.0
-offset_bottom = 646.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = 166.0
+offset_right = 166.0
+offset_bottom = 262.0
+grow_horizontal = 2
+grow_vertical = 2
 size_flags_vertical = 3
 theme = ExtResource("2_3jywo")
 theme_override_font_sizes/font_size = 32
@@ -52,16 +59,17 @@ text = "PLAY AGAIN"
 [node name="Code" type="Label" parent="Panel" unique_id=1214942582]
 unique_name_in_owner = true
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.215
-anchor_top = 0.397
-anchor_right = 0.777
-anchor_bottom = 0.44900003
-offset_left = -6.6900024
-offset_top = 0.104003906
-offset_right = 17.618042
-offset_bottom = 9.167969
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -398.5
+offset_top = -77.76001
+offset_right = 398.5
+offset_bottom = -37.76001
 grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 32
 text = "Link"
 horizontal_alignment = 1
@@ -69,14 +77,17 @@ vertical_alignment = 1
 
 [node name="Code2" type="Label" parent="Panel" unique_id=1978704750]
 layout_mode = 1
-anchors_preset = 5
+anchors_preset = 8
 anchor_left = 0.5
+anchor_top = 0.5
 anchor_right = 0.5
+anchor_bottom = 0.5
 offset_left = -396.0
-offset_top = 236.0
+offset_top = -148.0
 offset_right = 396.0
-offset_bottom = 276.0
+offset_bottom = -108.0
 grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 32
 text = "Enter Link In Browser To Proceed:"
 horizontal_alignment = 1
@@ -84,11 +95,18 @@ vertical_alignment = 1
 
 [node name="Button2" type="Button" parent="Panel" unique_id=1776704578]
 unique_name_in_owner = true
-layout_mode = 0
-offset_left = 517.0
-offset_top = 400.0
-offset_right = 849.0
-offset_bottom = 496.0
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -166.0
+offset_top = 16.0
+offset_right = 166.0
+offset_bottom = 112.0
+grow_horizontal = 2
+grow_vertical = 2
 theme_override_font_sizes/font_size = 32
 text = "Copy Link"
 
@@ -119,43 +137,78 @@ text = "Star Score"
 horizontal_alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="ScorePanel/Label" unique_id=444734509]
-layout_mode = 0
-offset_left = 398.374
-offset_top = 77.84
-offset_right = 478.374
-offset_bottom = 157.84
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.00003
+offset_top = -83.360016
+offset_right = -120.00003
+offset_bottom = -3.3600159
+grow_horizontal = 2
+grow_vertical = 0
 texture = ExtResource("5_bjd6y")
 
 [node name="TextureRect2" type="TextureRect" parent="ScorePanel/Label" unique_id=1829539819]
-layout_mode = 0
-offset_left = 478.374
-offset_top = 77.84
-offset_right = 558.374
-offset_bottom = 157.84
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -120.00003
+offset_top = -83.360016
+offset_right = -40.0
+offset_bottom = -3.3600159
+grow_horizontal = 2
+grow_vertical = 0
 texture = ExtResource("5_bjd6y")
 
 [node name="TextureRect3" type="TextureRect" parent="ScorePanel/Label" unique_id=818092887]
-layout_mode = 0
-offset_left = 558.374
-offset_top = 77.84
-offset_right = 638.374
-offset_bottom = 157.84
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -40.0
+offset_top = -83.360016
+offset_right = 40.0
+offset_bottom = -3.3600159
+grow_horizontal = 2
+grow_vertical = 0
 texture = ExtResource("5_bjd6y")
 
 [node name="TextureRect4" type="TextureRect" parent="ScorePanel/Label" unique_id=1267377969]
-layout_mode = 0
-offset_left = 638.374
-offset_top = 77.84
-offset_right = 718.374
-offset_bottom = 157.84
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = -83.360016
+offset_right = 120.0
+offset_bottom = -3.3600159
+grow_horizontal = 2
+grow_vertical = 0
 texture = ExtResource("5_bjd6y")
 
 [node name="TextureRect5" type="TextureRect" parent="ScorePanel/Label" unique_id=1163881928]
-layout_mode = 0
-offset_left = 718.374
-offset_top = 77.84
-offset_right = 798.374
-offset_bottom = 157.84
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = 120.0
+offset_top = -83.360016
+offset_right = 200.0
+offset_bottom = -3.3600159
+grow_horizontal = 2
+grow_vertical = 0
 texture = ExtResource("5_bjd6y")
 
 [node name="MusicPlayerNotifier" parent="." unique_id=238447166 instance=ExtResource("4_utxih")]
