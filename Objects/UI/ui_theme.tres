@@ -1,4 +1,4 @@
-[gd_resource type="Theme" load_steps=6 format=3 uid="uid://brpv3hhm8o0c7"]
+[gd_resource type="Theme" format=3 uid="uid://brpv3hhm8o0c7"]
 
 [ext_resource type="FontFile" uid="uid://ckxklj826lyw5" path="res://Fonts/CodeMan38-PressStart2P/PressStart2P-Regular.ttf" id="1_oen4b"]
 [ext_resource type="StyleBox" uid="uid://xs0vy6ky7gwv" path="res://Objects/UI/peach_panel_style_box.tres" id="2_k0iin"]

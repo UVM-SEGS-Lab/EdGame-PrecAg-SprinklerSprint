@@ -2,16 +2,16 @@
 
 [ext_resource type="Script" uid="uid://0hedb0cpd3k" path="res://Objects/zMisc/scene_transition.gd" id="1_kjn5h"]
 [ext_resource type="Theme" uid="uid://cmmx2yk0364n8" path="res://GenericUI/Resources/Themes/Generic_GUI_Theme.tres" id="2_3jywo"]
-[ext_resource type="Script" uid="uid://83u8jr2sc0ag" path="res://Objects/UI/score_label_updater.gd" id="3_4v0oi"]
 [ext_resource type="Script" uid="uid://ihngq6qm0kef" path="res://WinCode/WinCode.gd" id="3_bjd6y"]
 [ext_resource type="AudioStream" uid="uid://dgj0gjae345wv" path="res://Audio/Music/External/cat2x-RetroRPG/Festive.ogg" id="4_b4aho"]
 [ext_resource type="Theme" uid="uid://b7s80u668od01" path="res://GenericUI/Resources/Themes/Generic_Banner.tres" id="4_bjd6y"]
 [ext_resource type="PackedScene" uid="uid://c5uifoyqfxjke" path="res://Objects/MusicPlayerNotifier/music_player_notifier.tscn" id="4_utxih"]
+[ext_resource type="Texture2D" uid="uid://baam1o6x75dg7" path="res://Art/Sprites/star.png" id="5_bjd6y"]
 
 [node name="ScoreScreen" type="CanvasLayer" unique_id=1903328235]
 script = ExtResource("1_kjn5h")
 
-[node name="Panel" type="Panel" parent="." unique_id=827242977]
+[node name="Panel" type="Panel" parent="." unique_id=827242977 node_paths=PackedStringArray("star1", "star2", "star3", "star4", "star5", "banner")]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -19,6 +19,12 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_3jywo")
 script = ExtResource("3_bjd6y")
+star1 = NodePath("../ScorePanel/Label/TextureRect")
+star2 = NodePath("../ScorePanel/Label/TextureRect2")
+star3 = NodePath("../ScorePanel/Label/TextureRect3")
+star4 = NodePath("../ScorePanel/Label/TextureRect4")
+star5 = NodePath("../ScorePanel/Label/TextureRect5")
+banner = NodePath("../ScorePanel/Label")
 
 [node name="MainMenu" type="Button" parent="Panel" unique_id=1675150349]
 layout_mode = 0
@@ -86,7 +92,7 @@ offset_bottom = 496.0
 theme_override_font_sizes/font_size = 32
 text = "Copy Link"
 
-[node name="ScorePanel" type="Panel" parent="." unique_id=1908990062 node_paths=PackedStringArray("label")]
+[node name="ScorePanel" type="Panel" parent="." unique_id=1908990062]
 anchors_preset = -1
 anchor_left = 0.062
 anchor_top = 0.049
@@ -99,9 +105,6 @@ offset_bottom = 0.167999
 grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_3jywo")
-script = ExtResource("3_4v0oi")
-label = NodePath("Label")
-preceding_line = "GOOD IRRIGATION TIMING POINTS:\\n"
 
 [node name="Label" type="Label" parent="ScorePanel" unique_id=1818246421]
 layout_mode = 1
@@ -112,10 +115,48 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("4_bjd6y")
 theme_override_font_sizes/font_size = 48
-text = "GOOD IRRIGATION TIMING POINTS: 
-00000"
+text = "Star Score"
 horizontal_alignment = 1
-vertical_alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="ScorePanel/Label" unique_id=444734509]
+layout_mode = 0
+offset_left = 398.374
+offset_top = 77.84
+offset_right = 478.374
+offset_bottom = 157.84
+texture = ExtResource("5_bjd6y")
+
+[node name="TextureRect2" type="TextureRect" parent="ScorePanel/Label" unique_id=1829539819]
+layout_mode = 0
+offset_left = 478.374
+offset_top = 77.84
+offset_right = 558.374
+offset_bottom = 157.84
+texture = ExtResource("5_bjd6y")
+
+[node name="TextureRect3" type="TextureRect" parent="ScorePanel/Label" unique_id=818092887]
+layout_mode = 0
+offset_left = 558.374
+offset_top = 77.84
+offset_right = 638.374
+offset_bottom = 157.84
+texture = ExtResource("5_bjd6y")
+
+[node name="TextureRect4" type="TextureRect" parent="ScorePanel/Label" unique_id=1267377969]
+layout_mode = 0
+offset_left = 638.374
+offset_top = 77.84
+offset_right = 718.374
+offset_bottom = 157.84
+texture = ExtResource("5_bjd6y")
+
+[node name="TextureRect5" type="TextureRect" parent="ScorePanel/Label" unique_id=1163881928]
+layout_mode = 0
+offset_left = 718.374
+offset_top = 77.84
+offset_right = 798.374
+offset_bottom = 157.84
+texture = ExtResource("5_bjd6y")
 
 [node name="MusicPlayerNotifier" parent="." unique_id=238447166 instance=ExtResource("4_utxih")]
 audio = ExtResource("4_b4aho")

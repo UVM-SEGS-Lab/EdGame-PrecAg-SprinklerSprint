@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=19 format=3 uid="uid://b72k6vja6eba8"]
+[gd_resource type="TileSet" format=3 uid="uid://b72k6vja6eba8"]
 
 [ext_resource type="Texture2D" uid="uid://c6sldjyw76els" path="res://Art/Sprites/Soil/Default_Farmland.png" id="1_7hwo0"]
 [ext_resource type="Texture2D" uid="uid://cwthjhjjjta0e" path="res://Art/Sprites/Soil/Dry1_Farmland.png" id="2_o8h7f"]

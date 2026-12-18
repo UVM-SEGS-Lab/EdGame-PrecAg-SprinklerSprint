@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=19 format=3 uid="uid://4q5fin2binof"]
+[gd_resource type="TileSet" format=3 uid="uid://4q5fin2binof"]
 
 [ext_resource type="Texture2D" uid="uid://clpmf14ql1fwc" path="res://Art/External/Kenmi-CuteFantasyRPG/Tiles/Cliff_Tile.png" id="1_20nia"]
 [ext_resource type="Texture2D" uid="uid://pmkwb6ica5g7" path="res://Art/External/Kenmi-CuteFantasyRPG/Tiles/FarmLand_Tile.png" id="2_67oka"]
