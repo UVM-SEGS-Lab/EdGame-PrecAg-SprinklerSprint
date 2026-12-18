@@ -11,19 +11,20 @@ var selectedCode: String
 var htmlBase = "https://segsedu.w3.uvm.edu/"
 var prefix = "ATPA"
 var gameNumber = 5
-var winArray: Array = ["A","C","E","G","I","K","M","O","Q","S","U","W","Y"]
-var loseArray: Array = ["B","D","F","H","J","L","N","P","R","T","V","X","Z"]
 
 var code: String
 var starScore = 0
 
-func _generateCode(starCount: int, score: int, passed: bool) -> String:
-	var stateLetter
-	if passed:
-		stateLetter = winArray[randi_range(0,winArray.size()-1)]
-	else:
-		stateLetter = loseArray[randi_range(0,loseArray.size()-1)]
-	selectedCode = htmlBase + prefix + str(gameNumber) + "-" + stateLetter + str(starCount) + "-" + str(score)
+func _generateCode(starCount: int, score: int) -> String:
+	var letter
+	if starCount == 3:
+		letter = "A"
+	elif starCount == 4:
+		letter = "B"
+	elif starCount == 5:
+		letter = "C"
+	
+	selectedCode = htmlBase + prefix + str(gameNumber) + "-" + str(score) + "-" + letter
 	return selectedCode
 
 # Called when the node enters the scene tree for the first time.
@@ -51,8 +52,15 @@ func _ready() -> void:
 		if count > starScore:
 			star.self_modulate = Color.BLACK
 	
-	code = _generateCode(int (starScore), int(PointManager.points), true if (starScore >= 3) else false)
-	$Code.text = code;
+	if(starScore >= 3):
+		code = _generateCode(int (starScore), int(combinedScore))
+		$Code.text = code;
+	else:
+		$Code.text = "Did not recieve a passing Score, try again";
+		$Button2.visible = false
+		$Code2.visible = false
+		pass
+	
 	banner.text = "Star Score: " + str(starScore) + "/5"
 
 
