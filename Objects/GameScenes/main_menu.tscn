@@ -69,6 +69,7 @@ theme_override_font_sizes/font_size = 32
 text = "CREDITS"
 
 [node name="Quit" type="Button" parent="Panel/VBoxContainer/HBoxContainer2" unique_id=108283892]
+visible = false
 custom_minimum_size = Vector2(389.075, 0)
 layout_mode = 2
 size_flags_vertical = 4
