@@ -8,23 +8,17 @@ extends Node
 @export var banner: Label
 
 var selectedCode: String
-var htmlBase = "https://segsedu.w3.uvm.edu/"
-var prefix = "ATPA"
-var gameNumber = 5
+var htmlBase = "https://segsedu.w3.uvm.edu/agrotek/node/add/score?edit[field_score_stars][widget][0][value]="
+var htmlPostStars = "&edit[field_score_points][widget][0][value]="
+var htmlPostScore = "&edit[field_score_chapter][widget][0][target_id]="
+var gameNumber = 7
+
 
 var code: String
 var starScore = 0
 
 func _generateCode(starCount: int, score: int) -> String:
-	var letter
-	if starCount == 3:
-		letter = "A"
-	elif starCount == 4:
-		letter = "B"
-	elif starCount == 5:
-		letter = "C"
-	
-	selectedCode = htmlBase + prefix + str(gameNumber) + "-" + str(score) + "-" + letter
+	selectedCode = htmlBase + str(starCount) + htmlPostStars + str(score) + htmlPostScore + str(gameNumber)
 	return selectedCode
 
 # Called when the node enters the scene tree for the first time.
@@ -56,9 +50,9 @@ func _ready() -> void:
 		code = _generateCode(int (starScore), int(combinedScore))
 		$Code.text = code;
 	else:
-		$Code.text = "Did not recieve a passing Score, try again";
+		$Code2.text = "Did not recieve a passing Score, try again";
 		$Button2.visible = false
-		$Code2.visible = false
+		#$Code2.visible = false
 		pass
 	
 	banner.text = "Star Score: " + str(starScore) + "/5"
